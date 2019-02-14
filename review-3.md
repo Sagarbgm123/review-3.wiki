@@ -14,3 +14,21 @@ Energy Interaction|||
 Data Interaction|||
 Material Interaction|||
 Spatial Interaction|||
+
+ |sub system 2|
+
+a|sub system 1|sub system 3|sub system 4
+-|-|-|-
+Energy Interaction|||
+Data Interaction|||
+Material Interaction|||
+Spatial Interaction|||
+
+ |sub system 3|
+
+a|sub system 1|sub system 2|sub system 4
+-|-|-|-
+Energy Interaction|||
+Data Interaction|||
+Material Interaction|||
+Spatial Interaction|||
